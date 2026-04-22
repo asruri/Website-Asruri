@@ -1,0 +1,736 @@
+/*style untuk index.html*/
+/* 1. Reset Dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #fdf5e6;
+  color: #4b3621;
+}
+header {
+  background-color: #fff;
+  padding: 15px 0;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo img {
+  height: 60px;
+  display: block;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+.nav-links li {
+  margin-left: 20px;
+}
+.nav-links a {
+  color: blue;
+  text-decoration: none;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  background-color: #4b3621;
+  padding: 10px 0;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #d2b48c;
+}
+.hero {
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("download\ \(23\).jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.cta-button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 30px;
+  background-color: #e67e22;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.cta-button:hover {
+  background-color: #d35400;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  background-color: #fdf5e6; /* Warna latar krem lembut */
+  margin: 0;
+  padding: 0;
+}
+
+.section-layanan {
+  padding: 50px 20px;
+}
+
+.section-layanan h2 {
+  text-align: center;
+  color: #4b3621; /* Warna cokelat tua */
+  margin-bottom: 40px;
+  font-size: 2.2rem;
+  text-transform: uppercase;
+}
+
+/* 2. Container Produk (Desktop) */
+.container-produk {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* 3. Gaya Kartu Produk */
+.card-produk {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 280px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-produk:hover {
+  transform: translateY(-10px);
+}
+
+.card-produk img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.info-produk,
+.info_produk {
+  padding: 20px;
+  text-align: center;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.nama-produk {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #4b3621;
+  margin-bottom: 10px;
+  min-height: 1.5em;
+}
+
+.deskripsi {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.4;
+  margin-bottom: 15px;
+  flex-grow: 1;
+}
+
+.harga {
+  font-weight: bold;
+  color: #e67e22;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+.btn-beli {
+  background-color: #4b3621;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn-beli:hover {
+  background-color: #6d4c41;
+}
+
+/* --- 4. RESPONSIVE DESIGN (@media) --- */
+
+/* Untuk Tablet (Layar di bawah 768px) */
+@media screen and (max-width: 768px) {
+  .container-produk {
+    gap: 20px;
+  }
+
+  .card-produk {
+    width: calc(50% - 20px); /* Menampilkan 2 kartu per baris */
+  }
+}
+
+/* Untuk Handphone (Layar di bawah 480px) */
+@media screen and (max-width: 480px) {
+  .section-layanan h2 {
+    font-size: 1.6rem;
+  }
+
+  .card-produk {
+    width: 100%; /* Kartu melebar penuh 1 baris */
+    max-width: 320px;
+  }
+
+  .container-produk {
+    padding: 0 10px;
+  }
+}
+
+content-section {
+  padding: 80px 20px;
+  background-color: #fff; /* Latar belakang putih agar teks mudah dibaca */
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto; /* Menengahkan section */
+}
+
+.content-section h2 {
+  font-size: 2.5rem;
+  color: #4b3621; /* Cokelat tua */
+  margin-bottom: 20px;
+  font-family: "Playfair Display", serif; /* Font klasik untuk judul */
+}
+
+.content-section p {
+  font-size: 1.1rem;
+  color: #6d4c41; /* Cokelat lebih muda */
+  line-height: 1.8;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* STYLE UNTUK FOOTER */
+footer {
+  background-color: #4b3621;
+  color: #fdf5e6;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 50px;
+  border-top: 5px solid #e67e22; /* Garis hiasan oranye di atas footer */
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+/*style untuk about.html*/
+
+:root {
+  --primary-brown: #4e342e;
+  --accent-red: #8d6e63;
+  --creamy-bg: #fffbf0;
+  --text-color: #2e2e2e;
+  --white: #ffffff;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Robot, Helvetica, arial, sans-serif;
+  background-color: var(--creamy-bg);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+header {
+  background-color: var(--white);
+  padding: 0%15px 0;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.logokecil {
+  height: 200px;
+  width: auto;
+  border-radius: 50%;
+}
+
+nav {
+  background-color: var(--primary-brown);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 15px 0;
+}
+
+nav ul li {
+  margin: 0 20px;
+}
+nav ul li a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+
+nav ul li a {
+  color: #d7ccc8;
+}
+
+.about-hero {
+  background:
+    linear-gradient (rgba(0, 0, 0, 0.5) rgba(0, 0, 0, 0.5)),
+    url("download\ \(24\).jpg");
+  height: 300px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: var(--white);
+  padding: 0 20px;
+}
+
+.about-hero h2 {
+  font-size: 2rem;
+  font-style: italic;
+  max-width: 800px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.story-section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.story-section h3 {
+  color: var(--primary-brown);
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  border-bottom: 3px solid var(--accent-red);
+  display: inline-block;
+}
+
+.story-content p {
+  font-size: 1.1rem;
+  text-align: justify;
+  background: var(--white);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 5px 5px 15px rgb(0, 0, 0, 0.05);
+}
+
+.values-section {
+  padding: 60px 20px;
+  background-color: #f3e5f5;
+  text-align: center;
+}
+.values-section h2 {
+  margin-bottom: 40px;
+  color: var(--primary-brown);
+}
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax (280px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.values-grid,
+.values-item {
+  background: var(--white);
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  transition: transform 0.3s;
+  border-top: 5px solid var(--primary-brown);
+}
+
+.values-grid:hover,
+.values-item:hover {
+  transform: translateY(-5px);
+}
+
+.values-item h3,
+.values-grid h3 {
+  margin-bottom: 15px;
+  color: var(--accent-red);
+}
+
+.call-to-action {
+  padding: 80px 20px;
+  text-align: center;
+  background-color: var(--primary-brown);
+  color: var(--white);
+}
+
+.call-to-action h2 {
+  margin-bottom: 30px;
+  text-transform: capitalize;
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 15px 35px;
+  background-color: var(--white);
+  color: var(--primary-brown);
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 30px;
+  transition: all 0.3s;
+}
+
+.cta-button:hover {
+  background-color: var(--accent-red);
+  color: var(--white);
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  nav ul li {
+    margin: 5px 0;
+  }
+  .about-hero h2 {
+    font-size: 1.5rem;
+  }
+}
+/* styleuntuk about html*/
+body {
+  font-family: "Arial", sans-serif;
+  background-color: #fdf5e6;
+  margin: 0;
+  padding: 0;
+}
+
+.section-layanan {
+  padding: 50px 20px;
+}
+
+.section-layanan h2 {
+  text-align: center;
+  color: #4b3621;
+  margin-bottom: 40px;
+  font-size: 2.2rem;
+  text-transform: uppercase;
+}
+
+.container-produk {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card-produk {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 280px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-produk:hover {
+  transform: translateY(-10px);
+}
+
+.card-produk img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.info-produk,
+.info_produk {
+  padding: 20px;
+  text-align: center;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.nama-produk {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #4b3621;
+  margin-bottom: 10px;
+  min-height: 1.5em;
+}
+
+.deskripsi {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.4;
+  margin-bottom: 15px;
+  flex-grow: 1;
+}
+
+.harga {
+  font-weight: bold;
+  color: #e67e22;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+.btn-beli {
+  background-color: #4b3621;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn-beli:hover {
+  background-color: #6d4c41;
+}
+
+@media screen and (max-width: 768px) {
+  .container-produk {
+    gap: 20px;
+  }
+
+  .card-produk {
+    width: calc(50% - 20px);
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .section-layanan h2 {
+    font-size: 1.6rem;
+  }
+
+  .card-produk {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .container-produk {
+    padding: 0 10px;
+  }
+}
+
+/*styel untuk kontak */
+
+/* --- 1. Reset & Dasar --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  background-color: #fdf5e6; /* Warna krem lembut khas toko kue */
+  color: #4b3621; /* Cokelat tua */
+}
+
+/* --- 2. Navbar --- */
+.navbar {
+  background-color: #4b3621;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #e67e22; /* Warna oranye saat kursor di atas menu */
+}
+
+/* --- 3. Section Layanan --- */
+.section-layanan {
+  padding: 50px 20px;
+}
+
+.section-layanan h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2.2rem;
+  text-transform: uppercase;
+}
+
+/* --- 4. Container & Card Produk --- */
+.container-produk {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card-produk {
+  background-color: #fff;
+  width: 280px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-produk:hover {
+  transform: translateY(-10px);
+}
+
+.card-produk img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.info-produk,
+.info_produk {
+  padding: 20px;
+  text-align: center;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.nama-produk {
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  min-height: 1.5em;
+}
+
+.deskripsi {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 15px;
+  flex-grow: 1;
+}
+
+.harga {
+  font-weight: bold;
+  color: #e67e22;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+.btn-beli {
+  background-color: #4b3621;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-beli:hover {
+  background-color: #6d4c41;
+}
+
+/* --- 5. Responsive Design (@media) --- */
+
+/* Untuk Tablet */
+@media screen and (max-width: 768px) {
+  .navbar ul {
+    gap: 15px;
+  }
+
+  .card-produk {
+    width: calc(50% - 30px); /* 2 kolom di tablet */
+  }
+}
+
+/* Untuk Handphone */
+@media screen and (max-width: 480px) {
+  .navbar ul {
+    flex-direction: column; /* Menu berderet ke bawah */
+    align-items: center;
+    gap: 10px;
+  }
+
+  .section-layanan h2 {
+    font-size: 1.8rem;
+  }
+
+  .card-produk {
+    width: 100%; /* 1 kolom penuh di HP */
+    max-width: 320px;
+  }
+}

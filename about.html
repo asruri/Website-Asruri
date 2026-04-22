@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tentang Kami - Sweet Serenity Cakes</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* Mengambil Variabel & Reset dari Code Pertama */
+      :root {
+        --primary-color: #d4a373;
+        --secondary-color: #faedcd;
+        --accent-color: #e9edc9;
+        --text-dark: #45474b;
+        --white: #ffffff;
+        --primary-brown: #6d4c41;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        line-height: 1.6;
+        color: var(--text-dark);
+        background-color: #fefae0;
+      }
+
+      /* Navigasi (Persis Kode Pertama) */
+      header {
+        background-color: var(--white);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        padding: 1rem 5%;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo img {
+        height: 50px;
+        object-fit: contain;
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+      }
+
+      nav ul li {
+        margin-left: 20px;
+      }
+
+      nav ul li a {
+        text-decoration: none;
+        color: var(--text-dark);
+        font-weight: 600;
+        transition: color 0.3s;
+      }
+
+      nav ul li a:hover {
+        color: var(--primary-color);
+      }
+
+      /* --- STYLE KHUSUS KONTEN ABOUT --- */
+
+      .about-hero {
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+          url("https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&q=80&w=1000");
+        background-size: cover;
+        background-position: center;
+        height: 60vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: #ffffff;
+        padding: 0 20px;
+      }
+
+      .about-hero h2 {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(1.5rem, 5vw, 2.5rem);
+        max-width: 800px;
+        font-style: italic;
+        line-height: 1.4;
+      }
+
+      .story-section {
+        padding: 80px 8%;
+        background-color: var(--white);
+        text-align: center;
+      }
+
+      .story-content h3 {
+        font-family: "Playfair Display", serif;
+        font-size: 2.2rem;
+        color: var(--primary-brown);
+        margin-bottom: 25px;
+        position: relative;
+        display: inline-block;
+      }
+
+      .story-content h3::after {
+        content: "";
+        display: block;
+        width: 60px;
+        height: 3px;
+        background: var(--primary-color);
+        margin: 15px auto 0;
+      }
+
+      .story-content p {
+        max-width: 850px;
+        margin: 20px auto;
+        font-size: 1.1rem;
+        color: #555;
+        line-height: 1.8;
+      }
+
+      .values-section {
+        padding: 100px 8%;
+        text-align: center;
+      }
+
+      .values-section h2 {
+        font-family: "Playfair Display", serif;
+        margin-bottom: 60px;
+        font-size: 2.5rem;
+        color: var(--primary-brown);
+      }
+
+      .values-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .values-card {
+        background: var(--white);
+        padding: 50px 30px;
+        border-radius: 20px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.03);
+        transition: all 0.3s ease;
+        border: 1px solid rgba(212, 163, 115, 0.1);
+      }
+
+      .values-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 50px rgba(109, 76, 65, 0.1);
+      }
+
+      .values-card h4 {
+        color: var(--primary-color);
+        margin-bottom: 20px;
+        font-size: 1.4rem;
+        font-family: "Playfair Display", serif;
+      }
+
+      .about-cta {
+        background-color: #1a1a1a;
+        color: var(--white);
+        text-align: center;
+        padding: 100px 20px;
+      }
+
+      .about-cta h2 {
+        font-family: "Playfair Display", serif;
+        font-size: 2rem;
+        margin-bottom: 35px;
+      }
+
+      .btn-gold {
+        display: inline-block;
+        background-color: var(--primary-color);
+        color: var(--white);
+        padding: 16px 45px;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        transition: 0.3s;
+        cursor: pointer;
+      }
+
+      .btn-gold:hover {
+        background-color: #bc8a5f;
+        transform: scale(1.05);
+      }
+
+      /* Responsivitas Navigasi Mobile */
+      @media (max-width: 768px) {
+        header {
+          flex-direction: column;
+        }
+        nav ul {
+          margin-top: 15px;
+        }
+        nav ul li {
+          margin: 0 10px;
+        }
+        .story-section,
+        .values-section {
+          padding: 60px 5%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="logo.jpg.png" alt="Sweet Serenity Cakes Logo" />
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="about.html">Tentang Kami</a></li>
+          <li><a href="products.html">Layanan</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <article>
+        <section class="about-hero">
+          <h2>
+            "Jadilah seperti brownies: sederhana di luar, namun kaya dan
+            mendalam di dalam."
+          </h2>
+        </section>
+
+        <section class="story-section">
+          <div class="story-content">
+            <h3>Visi & Misi Kami</h3>
+            <p>
+              <strong>VISI:</strong> Menjadi pelopor inovasi kudapan brownies
+              yang memadukan resep tradisional dengan kreativitas modern, serta
+              memberikan pengalaman belanja digital yang termudah dan termanis
+              bagi pecinta cokelat.
+            </p>
+            <p>
+              <strong>MISI:</strong><br />
+              1. Memberikan pelayanan ramah sehangat sajian brownies kami.<br />
+              2. Menciptakan momen manis melalui kemasan yang personal.<br />
+              3. Menyediakan platform digital yang cepat dan transparan.
+            </p>
+          </div>
+        </section>
+
+        <section class="values-section">
+          <h2>Nilai Inti Kami</h2>
+          <div class="values-grid">
+            <div class="values-card">
+              <h4>Bahan Lokal & Premium</h4>
+              <p>
+                Cokelat batang pilihan, mentega segar, dan telur berkualitas
+                dari mitra lokal terjamin untuk rasa yang maksimal.
+              </p>
+            </div>
+            <div class="values-card">
+              <h4>Kualitas Autentik</h4>
+              <p>
+                Menjaga metode tradisional dalam setiap adonan untuk memastikan
+                tekstur brownies yang tetap <i>fudgy</i> dan asli.
+              </p>
+            </div>
+            <div class="values-card">
+              <h4>Komitmen Kesegaran</h4>
+              <p>
+                Semua produk kami dipanggang setiap hari (freshly baked) tanpa
+                pengawet buatan agar sampai ke tangan Anda dalam kondisi
+                terbaik.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="about-cta">
+          <h2>Siap mencicipi keaslian rasa kami?</h2>
+          <a href="products.html" class="btn-gold">Lihat Menu Kami</a>
+        </section>
+      </article>
+    </main>
+
+    <footer
+      style="
+        background-color: var(--text-dark);
+        color: var(--white);
+        text-align: center;
+        padding: 2rem 0;
+        margin-top: 50px;
+      "
+    >
+      <p>&copy; 2026 Sweet Serenity Cakes - Dijamin Halal</p>
+    </footer>
+  </body>
+</html>

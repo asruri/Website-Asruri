@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sweet Serenity Cakes</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* Variabel Warna */
+      :root {
+        --primary-color: #d4a373; /* Cokelat keemasan lembut */
+        --secondary-color: #faedcd; /* Krem muda */
+        --accent-color: #e9edc9; /* Hijau pastel lembut */
+        --text-dark: #45474b;
+        --white: #ffffff;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        line-height: 1.6;
+        color: var(--text-dark);
+        background-color: #fefae0;
+      }
+
+      /* Header & Navigasi */
+      header {
+        background-color: var(--white);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        padding: 1rem 5%;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo img {
+        height: 50px;
+        object-fit: contain;
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+      }
+
+      nav ul li {
+        margin-left: 20px;
+      }
+
+      nav ul li a {
+        text-decoration: none;
+        color: var(--text-dark);
+        font-weight: 600;
+        transition: color 0.3s;
+      }
+
+      nav ul li a:hover {
+        color: var(--primary-color);
+      }
+
+      /* Hero Section */
+      .hero {
+        height: 80vh;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+          url("https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&q=80&w=1089&ixlib=rb-4.0.3")
+            center/cover;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: var(--white);
+        padding: 0 20px;
+      }
+
+      .hero h1 {
+        font-family: "Playfair Display", serif;
+        font-size: 3rem;
+        margin-bottom: 1rem;
+        letter-spacing: 2px;
+      }
+
+      .hero p {
+        font-size: 1.2rem;
+        margin-bottom: 2rem;
+        max-width: 600px;
+      }
+
+      .cta-button {
+        display: inline-block;
+        background-color: var(--primary-color);
+        color: var(--white);
+        padding: 12px 30px;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: 600;
+        transition:
+          transform 0.3s,
+          background-color 0.3s;
+      }
+
+      .cta-button:hover {
+        background-color: #bc8a5f;
+        transform: scale(1.05);
+      }
+
+      /* Content Section */
+      .content-section {
+        padding: 80px 10%;
+        text-align: center;
+        background-color: var(--white);
+      }
+
+      .content-section h2 {
+        font-family: "Playfair Display", serif;
+        font-size: 2.5rem;
+        color: var(--primary-color);
+        margin-bottom: 20px;
+      }
+
+      .content-section p {
+        max-width: 800px;
+        margin: 0 auto;
+        font-size: 1.1rem;
+      }
+
+      /* Footer */
+      footer {
+        background-color: var(--text-dark);
+        color: var(--white);
+        text-align: center;
+        padding: 2rem 0;
+        margin-top: 50px;
+      }
+
+      /* Responsivitas (Mobile Friendly) */
+      @media (max-width: 768px) {
+        header {
+          flex-direction: column;
+        }
+
+        nav ul {
+          margin-top: 15px;
+        }
+
+        nav ul li {
+          margin: 0 10px;
+        }
+
+        .hero h1 {
+          font-size: 2rem;
+        }
+
+        .hero p {
+          font-size: 1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="logo.jpg.png" alt="Sweet Serenity Cakes Logo" />
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="about.html">Tentang Kami</a></li>
+          <li><a href="products.html">Layanan</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <h1>SELAMAT DATANG DI TOKO KUE KAMI</h1>
+      <p>Jelajahi solusi dan layanan terbaik kami yang kami tawarkan.</p>
+      <a href="products.html" class="cta-button">Lihat Lebih Lanjut</a>
+    </main>
+
+    <section id="Tentang" class="content-section">
+      <h2>Tentang Kami</h2>
+      <p>
+        Kami berdedikasi untuk memberikan kualitas dan cita rasa sejati dari
+        dapur lokal kami. Menggunakan bahan pilihan, dan rasa yang tak
+        terlupakan.
+      </p>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Sweet Serenity Cakes - Dijamin Halal</p>
+    </footer>
+  </body>
+</html>
